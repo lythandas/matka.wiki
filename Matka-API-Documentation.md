@@ -1,5 +1,3 @@
-# Matka API Documentation
-
 This document provides a comprehensive overview of the Matka backend API endpoints. The API is built with Fastify and uses PostgreSQL as its database. Authentication is handled via JWT tokens for most protected routes.
 
 **Base URL:** `/api` (e.g., `http://localhost:8080/api`)
